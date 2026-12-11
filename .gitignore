@@ -1,0 +1,11 @@
+# 编译产物：由 build.sh 从 smcfan.c 重建
+smcfan
+
+# 运行时状态
+run/
+watchdog.log
+
+# 备份
+*.bak
+*.bak-*
+node_modules/

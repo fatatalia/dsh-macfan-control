@@ -1,0 +1,24 @@
+{
+  "enabled": true,
+  "minRpm": 1000,
+  "pollSec": 3,
+  "hysteresisRpm": 80,
+  "curve": [
+    {
+      "tempC": 50,
+      "rpm": 1300
+    },
+    {
+      "tempC": 65,
+      "rpm": 2400
+    },
+    {
+      "tempC": 80,
+      "rpm": 3600
+    },
+    {
+      "tempC": 85,
+      "rpm": 4900
+    }
+  ]
+}
