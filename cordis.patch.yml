@@ -1,9 +1,9 @@
-# dsh-fan-control bundle patch
+# dsh-macfan-control bundle patch
 # 插入 host 插件行：Mac mini M4 风扇直控（SMC）。
 - insert:
-    - id: dsh-fan-control
-      name: dsh-fan-control
+    - id: dsh-macfan-control
+      name: dsh-macfan-control
       config:
-        configPath: ~/project/dsh-fan-control/config.json
+        configPath: ~/project/dsh-macfan-control/config.json
         smcfanPath: ''
         pollSec: 3
